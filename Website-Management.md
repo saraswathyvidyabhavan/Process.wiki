@@ -16,6 +16,7 @@
 * New Circular for public / students view
 * Adding, deleting and Modification of any information
 * Changes to Pictures / Adding new pictures
+* Periodic Review of Website
 
 # Actions to be taken
 * Collection of all relevant information related to the website changes such as text, images etc. - Anandhu
@@ -28,4 +29,5 @@
 * Anandhu confirms the change
 * AgateBC publishes the changes
 
-
+# Continuous Improvement
+* A periodic review must conducted every 3 months to check any required updates to the website
