@@ -11,12 +11,12 @@
 * Support - Principal, Office staff, Teachers
 * Informed - Public
 
-#Initiation
+# Initiation
 * New Circular for public / students view
 * Adding, deleting and Modification of any information
 * Changes to Pictures / Adding new pictures
 
-#Actions to be taken - Identification of changes to website
+# Actions to be taken - Identification of changes to website
 * Collection of all relevant information related to 
 
 
