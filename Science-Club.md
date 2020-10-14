@@ -8,11 +8,27 @@ The purpose of the Science Club is
 # RASCI
 * Accountable - 
 * Responsible
-  * Primary - 
-  * Secondary - 
-  * High - 
-Consult - Agate Business Consulting (agate.biz.consulting.com, hari@agatebc.com)
-Support - Principal, Office staff, Teachers
+  * Primary School - 
+  * Secondary School - 
+  * High School - 
+* Consult - Other Schools, Websites
+* Support - Principal, Office staff, Teachers
+
+# Regular Activities
+## Meetings
+* bi-weekly meeting to check the progress | 30 minutes
+* Monthly Meeting with Principal to update the activities | 30 minutes
+
+## Beginning of Year
+* Identifying students interested to join the Science Club | 1 Month
+* Find the representatives from Students | 1 Month
+
+## Science Exhibitions
+* http://www.iscexpo.in/
+* https://www.irisnationalfair.org/
+* https://vigyanprasar.gov.in/
+* https://www.fgsi.co.in/
+* https://ncsm.gov.in/
 
 # Resources
 * https://www.teachitscience.co.uk/transition/science-club-ideas
