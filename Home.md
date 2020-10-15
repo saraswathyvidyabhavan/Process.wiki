@@ -6,7 +6,9 @@
 
 ## Clubs & its functioning
 1. [Art Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Art-Club)
+1. [Book Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Book-Club)
 1. [Chess Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Chess-Club)
+1. [Literary Art Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Literary-Club)
 1. [Science Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Science-Club)
 1. [Maths Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Maths-Club)
 1. [Literary Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Literary-Club)
