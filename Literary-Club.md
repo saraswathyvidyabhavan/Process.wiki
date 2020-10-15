@@ -23,8 +23,26 @@ The purpose of the Maths Club is
 * Identifying students interested to join the Science Club | 1 Month
 * Find the representatives from Students | 1 Month
 
-## Maths Exhibitions
-* http://www.iscexpo.in/
+## Competitions/performances will be held every 2 months on one of the following topics
+* Debate
+* Declamation
+* Creative Writing
+* Recitation
+* Poster-Making
+* Slogan Writing
+* Theatre
+
+## Classes on one of the following topics will be held every 2 weeks
+* Debate
+* Declamation
+* Creative Writing
+* Recitation
+* Poster-Making
+* Slogan Writing
+* Theatre
+
+## Participate in Exhibitions
+* http://www.
 
 # Resources
 * https://
