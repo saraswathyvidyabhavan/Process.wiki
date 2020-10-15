@@ -31,5 +31,7 @@ A book club is a reading group, usually consisting of a number of people who rea
 * Bi-Weekly book reading, discussion and review
 * Bi-Weekly one book review document or video will be published
 
+## Competitions to take part
+
 # Resources
 * https://
