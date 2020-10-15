@@ -1,1 +1,1 @@
-This Page is created by Hariharakumar Ramanathan of Agate Business Consulting as part of consulting services for Saraswathy Vidyabhavan Central School, Thodupuzha. This cannot be replicated to another organization without the concern of Agate Business Consulting.
+This Page is created by Hariharakumar Ramanathan of Agate Business Consulting as part of consulting services for Saraswathy Vidyabhavan Central School, Thodupuzha. This should not be replicated to another organization without the concern of Saraswathy Vidyabhavan Central School and Agate Business Consulting.
