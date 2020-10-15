@@ -27,5 +27,9 @@ A book club is a reading group, usually consisting of a number of people who rea
 * Identifying students interested to join the Science Club | 1 Month
 * Find the representatives from Students | 1 Month
 
+## Routine Activities
+* Bi-Weekly book reading, discussion and review
+* Bi-Weekly one book review document or video will be published
+
 # Resources
 * https://
