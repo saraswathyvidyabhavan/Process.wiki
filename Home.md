@@ -4,13 +4,13 @@
 1. [Facebook Management](https://github.com/saraswathyvidyabhavan/Process/wiki/Facebook-Management)
 2. [Google Profile Management](https://github.com/saraswathyvidyabhavan/Process/wiki/Google-Profile-Management)
 
-## Clubs in Schools
-1. Art Club
-1. Chess Club
-1. Science Club
-1. Maths Club
-1. Literary Club
-1. Nature's Club
-1. Quiz Club
-1. Social Service Club
-1. Social Studies Club
+## Clubs & its functioning
+1. [Art Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Art-Club)
+1. [Chess Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Chess-Club)
+1. [Science Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Science-Club)
+1. [Maths Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Maths-Club)
+1. [Literary Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Literary-Club)
+1. [Nature's Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Nature's-Club)
+1. [Quiz Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Quiz-Club)
+1. [Social Service Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Social-Service-Club)
+1. [Social Studies Club](https://github.com/saraswathyvidyabhavan/Process/wiki/Social-Studies-Club)
