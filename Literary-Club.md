@@ -1,9 +1,12 @@
-# What is the purpose of a science club?
-The purpose of the Maths Club is 
-1. To promote an interest in the mathematics
-1. To experience the mathematics above and beyond the classroom setting
-1. To provide career information, and 
-1. To enhance the involvement of mathematics students within school.
+# What is Literary club?
+The Literary Club is a place where students can meet to do following actions:
+* Debate
+* Declamation
+* Creative Writing
+* Recitation
+* Poster-Making
+* Slogan Writing
+* Theatre
 
 # RASCI
 * Accountable - 
