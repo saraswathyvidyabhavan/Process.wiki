@@ -1,9 +1,8 @@
-# What is the purpose of a science club?
-The purpose of the Maths Club is 
-1. To promote an interest in the mathematics
-1. To experience the mathematics above and beyond the classroom setting
-1. To provide career information, and 
-1. To enhance the involvement of mathematics students within school.
+# What is chess club?
+Chess Club is open to all students, regardless of skill level. Whether you are a skilled player who wants to sharpen your skills and test them at competitions, or you just enjoy playing the game and don’t wish to compete, or you’re a beginner who wants to learn how to play the game, we welcome you.
+
+# What is the purpose of a Chess club?
+Playing chess helps to develop many mental skills that are useful in life, such as: logic, strategic and tactical thinking, planning and preparation, and problem-solving. Chess Club provides an opportunity to simply have fun playing the game and making friendships, while building these skills at the same time.
 
 # RASCI
 * Accountable - 
