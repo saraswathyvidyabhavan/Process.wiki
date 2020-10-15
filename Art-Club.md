@@ -30,6 +30,9 @@ The purpose of the Art Club is
 * Bi-weekly Art/craft class
 * Monthly competition
 
+## Competitions to take part
+* 
+
 ## Participate in Exhibitions
 * http://
 
