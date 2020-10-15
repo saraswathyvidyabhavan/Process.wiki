@@ -3,7 +3,7 @@ Our Art Club is open to all students who want to be creative. Our art club meets
 
 # What is the purpose of an Art club?
 The purpose of the Art Club is 
-1. To promote an interest in the art
+1. To promote an interest in the art, craft, painting etc.
 1. To experience the art above and beyond the classroom setting
 1. To provide career information, and 
 1. To enhance the involvement of art students within school.
@@ -26,8 +26,8 @@ The purpose of the Art Club is
 * Identifying students interested to join the Science Club | 1 Month
 * Find the representatives from Students | 1 Month
 
-## Maths Exhibitions
-* http://www.iscexpo.in/
+## Exhibitions
+* http://
 
 # Resources
 * https://
