@@ -22,8 +22,8 @@ Playing chess helps to develop many mental skills that are useful in life, such 
 * Identifying students interested to join the Science Club | 1 Month
 * Find the representatives from Students | 1 Month
 
-## Maths Exhibitions
+## Exhibitions
 * http://www.iscexpo.in/
 
 # Resources
-* https://
+* http://chesscoachresource.com/club-activities/
