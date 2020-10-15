@@ -26,7 +26,11 @@ The purpose of the Art Club is
 * Identifying students interested to join the Science Club | 1 Month
 * Find the representatives from Students | 1 Month
 
-## Exhibitions
+## Periodic Activities
+* Bi-weekly Art/craft class
+* Monthly competition
+
+## Participate in Exhibitions
 * http://
 
 # Resources
